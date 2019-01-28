@@ -4,8 +4,7 @@ Github is a control system helps to notice the changes in the file.
 Description: 
 Github gives flexibility for many users to work on a single platform
 1. Downloaded GitHub from the website (https://desktop.github.com/)
-![](https://github.com/sravan9393/ASE-Lab-Assignment-1/raw/master/Screenshots/Git%20Bash%20-1.png)
- 
+![](https://github.com/sravan9393/ASE-Lab-Assignment-1/raw/master/Screenshots/GitHub%20for%20desktop%20-%202.png)
 
 # Git Bash for windows
 ## About Git Bash:
@@ -13,7 +12,7 @@ It is used to activate the Git Resipotary Functions.
 Description:
 It contains  Git and Bash. Unix shell command line interface is performed on Bash and Git is a version control system.
 
-1. DownloadedGitBash ()
+1. Downloaded GitBash
 ![](https://github.com/sravan9393/ASE-Lab-Assignment-1/raw/master/Screenshots/Git%20Bash%20-1.png)
 ![](https://github.com/sravan9393/ASE-Lab-Assignment-1/raw/master/Screenshots/Git%20Bash%20-%202.png)
 
