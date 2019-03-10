@@ -30,7 +30,6 @@ var addCustomer = (customerId,customerName,customerEmail) => {
         return Cust
     }
 
-};
 
 * Implemented function for viewing the customer.
 
@@ -49,7 +48,6 @@ var getCust = (customerId) => {
 
     return getCustomers[0]
 
-};
 
 * Implemented function for updating the customer.
 
@@ -67,7 +65,6 @@ var updateCust = (customerId,customerName,customerEmail) => {
         saveCustomers(filteredCust);
         return Cust;
     }
-};
 
 * Implemented function for removing the customer.
 
@@ -83,5 +80,4 @@ var removeCust = (customerId) => {
 
     return CustomerInfo.length !== filteredCust.length
 
-};
 
