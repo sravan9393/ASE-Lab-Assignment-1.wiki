@@ -16,7 +16,7 @@ To create a CRUD API for data regarding the customers with fields such as custom
 
 * Implemented function for adding the customer.
 
-var addCustomer = (customerId,customerName,customerEmail) => {
+    var addCustomer = (customerId,customerName,customerEmail) => {
     var CustomerInfo = fetchCust();
     var Cust = {customerId,customerName,customerEmail}
 
@@ -38,7 +38,7 @@ var getAllCust = () => {
 };
 
 
-var getCust = (customerId) => {
+    var getCust = (customerId) => {
 
     var CustomerInfo = fetchCust();
 
@@ -68,7 +68,7 @@ var updateCust = (customerId,customerName,customerEmail) => {
 
 * Implemented function for removing the customer.
 
-var removeCust = (customerId) => {
+    var removeCust = (customerId) => {
 
     var CustomerInfo = fetchCust();
 
