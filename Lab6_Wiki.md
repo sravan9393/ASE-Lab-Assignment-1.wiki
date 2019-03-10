@@ -80,4 +80,41 @@ var updateCust = (customerId,customerName,customerEmail) => {
 
     return CustomerInfo.length !== filteredCust.length
 
+## Command line functions using express framework:
+
+* We have created the command line operations for customer related data as follows.
+
+![](https://github.com/sravan9393/ASE-Lab-Assignment-1/blob/master/Lab6/Documentation/customer_options.PNG)
+
+* Configured list of commands like add, list, read, update and remove commands.
+
+![](https://github.com/sravan9393/ASE-Lab-Assignment-1/blob/master/Lab6/Documentation/add%2C%20view%2C%20remove%2C%20update.PNG)
+
+* We have also implemented read, update and delete commands.
+
+![](https://github.com/sravan9393/ASE-Lab-Assignment-1/blob/master/Lab6/Documentation/3.PNG)
+
+* Outputs of all the commands :
+
+For Adding the customer :
+
+![](https://github.com/sravan9393/ASE-Lab-Assignment-1/blob/master/Lab6/Documentation/add.PNG)
+
+For viewing the customer :
+
+![](https://github.com/sravan9393/ASE-Lab-Assignment-1/blob/master/Lab6/Documentation/view.PNG)
+
+For updating the customer :
+
+![](https://github.com/sravan9393/ASE-Lab-Assignment-1/blob/master/Lab6/Documentation/update.PNG)
+
+For removing the customers :
+
+![](https://github.com/sravan9393/ASE-Lab-Assignment-1/blob/master/Lab6/Documentation/remove.PNG)
+
+## Tasks :
+
+* Dinesh Kusam -- Created Add, View functions.
+* Sravan Pagadala -- Created Update and Remove functions
+
 
