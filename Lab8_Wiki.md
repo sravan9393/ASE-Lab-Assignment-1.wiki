@@ -43,6 +43,3 @@ Note: In Order to obtain the token we should not convert that JSON format messag
 * Sravan Pagadala -- Created JSON web tokens in Server.Js file
 
 
-
-
--
